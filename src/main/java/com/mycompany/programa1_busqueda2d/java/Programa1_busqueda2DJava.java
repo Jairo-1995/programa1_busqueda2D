@@ -6,7 +6,7 @@ package com.mycompany.programa1_busqueda2d.java;
 
 /**
  *
- * @author FAMILIA G.A
+ * @author Jairo Mamallacta
  */
 public class Programa1_busqueda2DJava {
 
